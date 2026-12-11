@@ -1,0 +1,11 @@
+:root{color-scheme:light dark;font-family:system-ui,sans-serif;line-height:1.65}
+body{margin:0;background:Canvas;color:CanvasText}
+main{max-width:43rem;margin:0 auto;padding:clamp(1.25rem,5vw,3.5rem)}
+h1{line-height:1.18;margin:.65rem 0;font-size:clamp(1.75rem,5vw,2.7rem)}
+a{color:LinkText;text-underline-offset:.18em;overflow-wrap:anywhere}
+.brand{font-weight:650}
+.meta{font-size:.875rem}
+.languages{padding-inline-start:1.3rem}
+li{margin-block:.55rem}
+strong{display:inline-block;margin-inline-end:.4em}
+footer{border-top:1px solid GrayText;padding-top:1rem;margin-top:2rem;font-size:.9rem}
